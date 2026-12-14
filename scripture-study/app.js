@@ -1,0 +1,2 @@
+(()=>{"use strict";const passage=document.getElementById("passage");const verse=document.getElementById("verse");const complete=document.getElementById("complete");const result=document.getElementById("result");function render(){verse.textContent=passage.value;result.textContent=''}passage.onchange=render;complete.onclick=()=>result.textContent='Reading complete. Take a moment to reflect.';render();
+ document.getElementById("reset").onclick=()=>location.reload();})();
